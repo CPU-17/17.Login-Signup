@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+    color: #fff;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../img/splash.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.container {
+    min-width: 360px;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 1px 1px 5px 2px rgba(0,0,0,0.3);
+}
+
+.box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.box input {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    outline: none;
+    color: #444;
+}
+
+.btn{
+    color: #fff;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    background-color: dodgerblue;
+    border: none;
+    transition: 0.2s ease;
+}
+
+.btn:hover{
+    background-color: rgb(46, 118, 190);
+}
+
+.small-btn{
+    display: flex;
+    gap: 10px;
+    
+}
+
+.small-btn button{
+    color: #fff;
+    width: 50%;
+    padding: 10px 20px;
+}
+
+.teal{
+    background-color: rgb(1, 163, 163);
+    border: none;
+    transition: 0.2s ease;
+
+}
+
+.teal:hover{
+    background-color: rgb(15, 133, 133);
+}
+
+.hotpink{
+    background-color: hotpink;
+    border: none;
+    transition: 0.2s ease;
+
+}
+
+.hotpink:hover{
+    background-color: rgb(206, 83, 145);
+}
